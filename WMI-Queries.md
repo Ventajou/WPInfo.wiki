@@ -1,4 +1,3 @@
-# WMI Queries
 ## Overview
 WMI Queries are written in WQL - a cut-down version of the standard SQL language specifically for reading information about the system through WMI (Windows Management Instrumentation). You can find the [WQL (SQL for WMI) Language Reference](https://msdn.microsoft.com/en-us/library/aa394606(v=vs.85).aspx) at Microsoft's MSDN site.
 
